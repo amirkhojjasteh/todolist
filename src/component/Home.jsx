@@ -25,7 +25,7 @@ function Home() {
         }}
       >
         <h1 className="logo" >
-          Notes
+          Notesgoit
         </h1>
        {user ? (
         <div  style={{ color: "#b7bdb9ff", fontSize: "33px", marginRight: "200px" }} >
